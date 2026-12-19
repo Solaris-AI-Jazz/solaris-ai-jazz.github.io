@@ -1,5 +1,5 @@
 ---
-# No page title here, so the browser tab shows the site title alone.
+title: "Solaris: Crafting AI Sentience in Music"   # same as the site title, so the tab shows it once
 ---
 <!-- Home page. The two lists below fill themselves from the newest posts. -->
 
