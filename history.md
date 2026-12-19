@@ -17,19 +17,27 @@ The number of stages is open. Nominally there are ten: "if it happens to be 20 a
 
 - **1978 onwards.** Craig starts on drums and a ZX Spectrum at the age of eight. *(Craig's view)*
 - **2004.** He is composer-in-residence in Antarctica and makes *Singing Ringing Buoy*. Real-time and generative work follows from there. *(Craig's view)*
-- **2016.** Craig and Fabrizio Poltronieri begin working together on creative AI. *(from a paper: Poltronieri & Vear, 2025)*
-- **2018 onwards.** The Embodied Musicking Robots project, whose approach (AI that takes part in music-making through the body, not through notation) is the root of Solaris. *(from a paper: Vear, 2021, Frontiers in Robotics and AI)*
-- **?** Proto-experiments. *(details to be confirmed)*
+- **2016.** Craig and Fabrizio Poltronieri begin working together on creative AI, founding a Creative-AI research lab at a previous institution. *(from a paper: Poltronieri & Vear, 2025)*
+- **2018 onwards.** The Embodied Musicking Robots project. Its approach, AI that takes part in music-making from inside the flow rather than through notation or audio generation, is the root of Solaris. *(from a paper: Vear, 2021, Frontiers in Robotics and AI; Vear, "Embodied Musicking Robots", in* The Language of Creative AI*, Springer, 2022)*
 
-## 'Patabots (2019)
+## 'Patabots (2019 to 2020)
 
-The project's first recordings were made under the name 'Patabots: *The Voight-Kampff Test* and *Seven Pleasures of Pris* (both 2019, on Bandcamp). *(Craig's view; observed in recordings)* Both titles point to Philip K. Dick's androids. The test that tells a machine from a human, and an android who wants to live, open a project that would ask whether a machine can take part in music as a partner. *(details to be confirmed)*
+The project's first recordings were released under the name 'Patabots. *(Craig's view)*
+
+- ***Seven Pleasures of Pris*** (released 2 December 2019). An improvising AI robot duo modelled on *ev2*, a drum and soprano-sax duet by Craig Vear and Jonathan Eato. Two AI bots, each on a small wheeled robot, listen to each other and improvise live with no human intervention. The code's own description lists what each bot does: "listening; having my own train-of-thought; being surprised and maybe doing something with that; being surprising". It is the first appearance of the thought-trains that run through every later stage. Each bot combines a bank of neural networks, queries into a dataset of a human improvising with the robots, and a short-term audio memory, all gated by an "affect module". *(tested in code: [Seven_Pleasures_of_Pris](https://github.com/craigvear/Seven_Pleasures_of_Pris), Max/MSP and Python, MIT licence)*
+- ***The Voight-Kampff Test*** (released 11 December 2019). "Boxing match music performance for four neural nets": a single AI bot leads a free-improvising garage band of sax, bass and drums. Its design follows Rodney Brooks's "intelligence without representation": no model of what the music should sound like, only a bot "coping in a dynamic and changing world". *(tested in code: [Voight---Kampff_Test](https://github.com/craigvear/Voight---Kampff_Test), MIT licence)*
+
+Both albums were first released on patabots.bandcamp.com and are now on [Solaris's Bandcamp](https://solarisjazz.bandcamp.com/). Their titles come from Philip K. Dick's androids: the test that tells a machine from a human, and an android who wants to live. *(details to be confirmed)*
+
+## The Embodied AI engine (2020 to 2021)
+
+During 2020 the Max patches were rebuilt in Python as the **EMR** engine (October to November 2020), with a dataset engine, neural-network predictions, an affect module and robot control. *(tested in code: [EMR](https://github.com/craigvear/EMR))* Its successor, **EMRv3**, was described in its source as "Embodied AI Engine Prototype v0.10 … Dedicated to Fabrizio Poltronieri". It is a server of neural networks whose code "controls all thought-trains and affect responses", trained on the Embodied Musicking Dataset recorded during the first 2020 lockdown, with new models added through 2021. *(tested in code: [EMRv3](https://github.com/craigvear/EMRv3), November 2020 to September 2021; from a paper: Vear et al., EvoMUSART 2024)* This engine became the core AI of Solaris, and of Jess+.
 
 ## Stage 1: *Tree Mountains*
 
-A trio of AI piano, AI bass and AI drums/TR-909, with Craig as "a single human-in-the-loop on drums". *(Bandcamp)* The AI musicians were trained on the Embodied Musicking Dataset, recorded with professional musicians during the first 2020 COVID lockdown. It captured how players move and respond, not only the notes they play. *(from a paper: Vear, Poltronieri et al., EvoMUSART)* *(details to be confirmed)* The ensemble has been performing "since 2019 in various guises". *(from a paper: Vear & Poltronieri, Crafting Artificial Musicians)*
+A trio of AI piano, AI bass and AI drums/TR-909, with Craig as "a single human-in-the-loop on drums". *(Bandcamp)* Its AI musicians run on the Embodied AI engine described above. *(from a paper: Vear & Poltronieri, "Crafting Artificial Musicians", in* Artificial Media*, Springer, 2025)* The ensemble has been performing "since 2019 in various guises". *(from a paper: Vear & Poltronieri, Crafting Artificial Musicians)*
 
-Recordings on Bandcamp include the studio album *Tree Mountains*, demos (2024), and live sets at AIMC in Oxford (September 2024), Stallet in Stockholm (December 2024), Monash Music and SensiLab in Victoria, Australia, Oxford University, and The Bell in Beeston, Nottingham. Codebase: `AI_jazz_trio`. *(details to be confirmed)*
+Performances include the Haslet Rooms, London (March 2024); New College, Oxford (June 2024); AIMC, Oxford (September 2024); SensiLab, Monash University (September 2024); Music, Monash University (October 2024); and Stallet, Stockholm (December 2024), alongside the paper "Musicking with Solaris" at the first MAI Music Studies conference there. The live album *Tree Mountains – LIVE* was released in May 2025. *(The Digital Score outputs list; Bandcamp)* Codebase: `AI_jazz_trio`. *(details to be confirmed)*
 
 ## Stage 2: *Extensors*
 
