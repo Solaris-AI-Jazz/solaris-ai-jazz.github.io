@@ -2,7 +2,8 @@
 # GitHub Pages builds this site with Jekyll automatically on every push to main.
 # No build step is needed on your own machine.
 
-title: "Solaris"
+title: "Solaris: Crafting AI Sentience in Music"   # shown in the browser tab
+short_title: "Solaris"   # shown in the page header
 description: >-
   Solaris is a long-term programme of human–AI musicking: AI musicians
   improvising live with a human drummer. This site charts how its theory,

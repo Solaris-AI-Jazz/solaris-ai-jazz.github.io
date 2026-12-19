@@ -1,5 +1,5 @@
 ---
-title: Solaris
+# No page title here, so the browser tab shows the site title alone.
 ---
 <!-- Home page. The two lists below fill themselves from the newest posts. -->
 
