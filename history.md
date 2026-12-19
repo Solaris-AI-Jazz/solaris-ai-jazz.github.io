@@ -31,6 +31,8 @@ Both albums were first released on patabots.bandcamp.com and are now on [Solaris
 
 ## The Embodied AI engine (2020 to 2021)
 
+In March 2020, as the first COVID lockdown began, Craig and collaborators recorded the **Embodied Musicking Dataset** (version 1), using a capture application called *Blue Haze*. Ten jazz pianists played over the same bass track while their brain activity (EEG), skin conductance and body movement were recorded alongside the audio, with a self-reported flow rating. It is the dataset the AI's neural networks are trained on, and the starting point for the dataset now being designed for Solaris 4. *(from a paper: Vear et al., EvoMUSART 2024; tested in code: emb_mus_dataset_2, first commit 12 March 2020)*
+
 During 2020 the Max patches were rebuilt in Python as the **EMR** engine (October to November 2020), with a dataset engine, neural-network predictions, an affect module and robot control. *(tested in code: [EMR](https://github.com/craigvear/EMR))* Its successor, **EMRv3**, was described in its source as "Embodied AI Engine Prototype v0.10 … Dedicated to Fabrizio Poltronieri". It is a server of neural networks whose code "controls all thought-trains and affect responses", trained on the Embodied Musicking Dataset recorded during the first 2020 lockdown, with new models added through 2021. *(tested in code: [EMRv3](https://github.com/craigvear/EMRv3), November 2020 to September 2021; from a paper: Vear et al., EvoMUSART 2024)* This engine became the core AI of Solaris, and of Jess+.
 
 ## Stage 1: *Tree Mountains*
