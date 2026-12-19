@@ -4,7 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
+  <!-- Browser tab text: 'Page title | Site title', or the site title alone on the home page. -->
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  {% seo title=false %}
   <!-- Tells AI crawlers our training reservation (see licence.md). -->
   <meta name="tdm-reservation" content="1">
   <meta name="tdm-policy" content="{{ '/licence/' | absolute_url }}">
