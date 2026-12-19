@@ -13,6 +13,7 @@ Each claim carries a marker of how strong it is:
 - *Craig's view*: his stated position
 - *from a paper*: a cited text, with its authors named when it is co-authored
 - *argued* or *contested*: reasoned but not tested, or disputed by a collaborator
+- *speculative*: an open idea offered to provoke thought, not yet argued in full
 
 <!-- Posts are sorted by their `order` number (chronological: 100 = 2014, and so on).
      `period` is the label shown. -->
