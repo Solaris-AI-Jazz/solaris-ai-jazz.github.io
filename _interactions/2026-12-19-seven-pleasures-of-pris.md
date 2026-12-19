@@ -39,7 +39,7 @@ The README lists what the system is for, in the first person:
 
 This README is the earliest written trace of Solaris's architecture.
 
-- **Thought-trains.** Several parallel streams (networks, dataset, memory), with a gate choosing between them, is the structure Solaris still runs at ten frames a second. The corpus's charter credits the idea to David Gelernter's *The Muse in the Machine* (1994), and the 2019 README already speaks of "my own train-of-thought". *(Open for Craig: when did Gelernter enter the design?)*
+- **Thought-trains.** Several parallel streams (networks, dataset, memory), with a gate choosing between them, is the structure Solaris still runs at ten frames a second. The corpus's charter credits the idea to David Gelernter's *The Muse in the Machine* (1994), and the 2019 README already speaks of "my own train-of-thought". Craig first met Gelernter's ideas during his PhD (2008–2011), so the thought-train concept was already a decade old by the time it reached code here. *(Craig's view)*
 - **Surprise.** "Being surprised and maybe doing something with that" is, seven years early, the question behind Solaris's attending listener and its SUSTAINED_SURPRISE measure. The charter's balance of "predictable, familiar, surprising and perplexing" starts here.
 - **The body in the data.** Kinect limb positions paired with sound are the seed of the Embodied Musicking Dataset recorded a few months later, in March 2020.
 - **The Turing test, refused.** "A 'Turing Test' of this approach to AI is only to be felt inside the musicking." This is Solaris's position still: the evidence that matters is inside the music.
