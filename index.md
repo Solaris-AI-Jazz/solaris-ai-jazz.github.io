@@ -2,6 +2,8 @@
 title: "Solaris: Crafting AI Sentience in Music"   # same as the site title, so the tab shows it once
 ---
 <!-- Home page. The two lists below fill themselves from the newest posts. -->
+<!-- Banner: a frame of Fabrizio Poltronieri's Backstage score. -->
+<div class="hero" style="background-image: url('{{ '/assets/img/backstage/backstage-1.jpg' | relative_url }}')" role="img" aria-label="A frame from Backstage, the visual score by Fabrizio Poltronieri: overlapping blue, cyan and magenta shards"><p>An AI jazz ensemble, and the record of what we learn from it.</p></div>
 
 **Solaris** is a jazz ensemble in which AI musicians improvise live with a human drummer, Craig Vear. Since 2019 it has grown in stages. Each stage has its own codebase, its own album and its own questions, and each takes its name from the ocean's formations in Stanisław Lem's *Solaris*. Its long aim is an AI that leads aesthetic development and may have something like perceptual experience within musicking. That aim is held as a question, not a claim.
 

@@ -4,6 +4,9 @@ layout: default
 <!-- Layout for one post in either blog stream. -->
 <article>
   <p class="stream">{{ page.stream }}{% if page.date %} · {{ page.date | date: "%-d %B %Y" }}{% endif %}</p>
+  <!-- One of Fabrizio Poltronieri's Backstage shards, picked from the page address so it stays the same on every visit. -->
+  {% assign shard = page.url | size | modulo: 9 | plus: 1 %}
+  <img class="shard" src="{{ '/assets/img/backstage/shard-' | append: shard | append: '.png' | relative_url }}" alt="">
   <h1>{{ page.title }}</h1>
 
   {% if page.fiction %}
