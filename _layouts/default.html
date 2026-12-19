@@ -10,7 +10,7 @@
   <!-- Tells AI crawlers our training reservation (see licence.md). -->
   <meta name="tdm-reservation" content="1">
   <meta name="tdm-policy" content="{{ '/licence/' | absolute_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
   {% include nav.html %}
