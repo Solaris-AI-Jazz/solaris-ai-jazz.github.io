@@ -3,7 +3,7 @@ title: "The Digital Score: the Living Score and the flow (2019)"
 date: 2026-12-19
 period: "2017–2019"
 order: 400
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T2 graphic score, T3 artificial sentience]
 corpus_sources: ["Vear 2019, The Digital Score (Routledge)", "master §3.1", P-01]
 ---

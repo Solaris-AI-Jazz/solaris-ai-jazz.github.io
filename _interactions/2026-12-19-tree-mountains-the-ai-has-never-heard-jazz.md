@@ -3,7 +3,7 @@ title: "Tree Mountains: the AI has never heard jazz (2023–2024)"
 date: 2026-12-19
 period: "2023–2024"
 order: 1100
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T1 phenomenology module, T2 graphic score, T3 artificial sentience]
 corpus_sources: ["Vear & Poltronieri 2025, Crafting Artificial Musicians, in Artificial Media (Springer)", "solarisjazz.bandcamp.com", P-07]
 ---

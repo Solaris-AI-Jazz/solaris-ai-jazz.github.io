@@ -3,7 +3,7 @@ title: "Seven Pleasures of Pris: the first thought-trains (2019)"
 date: 2026-12-19
 period: "2019"
 order: 500
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T1 phenomenology module]
 corpus_sources: ["github.com/craigvear/Seven_Pleasures_of_Pris", "master §3.7", P-07, K-08]
 ---

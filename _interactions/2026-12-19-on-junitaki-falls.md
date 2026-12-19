@@ -3,7 +3,7 @@ title: "On Junitaki Falls: thought-trains and shared memories (2016–2017)"
 date: 2026-12-19
 period: "2016–2017"
 order: 250
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T1 phenomenology module]
 corpus_sources: ["Vear 2022, Embodied AI and musicking robotics, in The Language of Creative AI (Springer)", P-07]
 ---

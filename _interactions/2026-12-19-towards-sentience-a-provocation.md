@@ -3,7 +3,7 @@ title: "Towards sentience: a provocation, and who made it (2024)"
 date: 2026-12-19
 period: "2024"
 order: 1200
-published: false   # set to true once Craig approves
+published: true
 threads: [T3 artificial sentience]
 corpus_sources: ["Poltronieri & Vear 2024, Towards sentience: A path through jazz, datasets and digital scores (ISEA 2024, Brisbane)", "inbox/READING-poltronieri-vear-isea-2024.md", D-22, D-24, P-35]
 ---

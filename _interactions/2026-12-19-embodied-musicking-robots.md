@@ -3,7 +3,7 @@ title: "Embodied Musicking Robots: coping, experiential learning and belief (201
 date: 2026-12-19
 period: "2018–2021"
 order: 700
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T3 artificial sentience]
 corpus_sources: ["Vear 2021, Creative AI and Musicking Robots, Frontiers in Robotics and AI 8:631752", "github.com/craigvear/EMR", "github.com/craigvear/EMRv3"]
 ---

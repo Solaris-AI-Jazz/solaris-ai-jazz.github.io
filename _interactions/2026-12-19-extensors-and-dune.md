@@ -3,7 +3,7 @@ title: "Extensors and Dune: machine jazz in punk's spirit (2024–2025)"
 date: 2026-12-19
 period: "2025"
 order: 1300
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T2 graphic score, T3 artificial sentience]
 corpus_sources: ["Poltronieri & Vear 2025, AI sentience is just around the corner: Solaris 2, a creative-AI score and punk rock band with human in the loop (CC BY 3.0)", "Craig, 19 Dec 2026", "solarisjazz.bandcamp.com"]
 ---

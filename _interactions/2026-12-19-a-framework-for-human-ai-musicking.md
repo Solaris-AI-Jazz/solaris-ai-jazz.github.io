@@ -3,7 +3,7 @@ title: "A framework for human–AI musicking: ten questions (2023)"
 date: 2026-12-19
 period: "2023"
 order: 900
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T1 phenomenology module]
 corpus_sources: ["Vear, Benford, Martinez Avila & Moroz 2023, Human-AI Musicking: A Framework for Designing AI for Music Co-creativity (AIMC 2023)"]
 ---

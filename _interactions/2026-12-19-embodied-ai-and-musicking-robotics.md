@@ -3,7 +3,7 @@ title: "Embodied AI: music heard so deeply (2022)"
 date: 2026-12-19
 period: "2022"
 order: 800
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T1 phenomenology module, T3 artificial sentience]
 corpus_sources: ["Vear 2022, Embodied AI and musicking robotics, in Vear & Poltronieri (eds), The Language of Creative AI (Springer)", P-07, P-23]
 ---

@@ -3,7 +3,7 @@ title: "The Voight-Kampff Test: a garage band with no humans (2019)"
 date: 2026-12-19
 period: "2019"
 order: 550
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice]
 corpus_sources: ["github.com/craigvear/Voight---Kampff_Test", "patabots.bandcamp.com/album/the-voight-kampff-test"]
 ---

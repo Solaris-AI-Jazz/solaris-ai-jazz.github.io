@@ -3,7 +3,7 @@ title: "Before the genesis: sound theatre and the autonomous laptop (2008–2011
 date: 2026-12-19
 period: "2008–2011"
 order: 50
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T1 phenomenology module, T3 artificial sentience]
 corpus_sources: ["Vear 2011, PhD thesis, University of Salford (library/vear/PHD-vear_thesis_POST-VIVA-Final.docx)", "Craig, 19 Dec 2026"]
 ---

@@ -3,7 +3,7 @@ title: "RAMI: tool or partner, dancer or score? (2025)"
 date: 2026-12-19
 period: "2025"
 order: 1400
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T1 phenomenology module]
 corpus_sources: ["Miles, Hazzard, Moroz, Bishop & Vear 2025, Meaningful Interactions in Human-AI Musicking (Audio Mostly 2025)"]
 ---

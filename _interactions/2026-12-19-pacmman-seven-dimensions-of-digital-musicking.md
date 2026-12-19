@@ -3,7 +3,7 @@ title: "PACMMAN: seven dimensions of digital musicking (2025)"
 date: 2026-12-19
 period: "2025"
 order: 1500
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T2 graphic score]
 corpus_sources: ["Vear 2025, Analysing the DigiScore corpus: the PACMMAN framework (TENOR 2025)", "Vear, PACMMAN chapter (final draft, Sept 2026; not yet published)"]
 ---

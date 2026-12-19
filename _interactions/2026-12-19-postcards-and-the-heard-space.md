@@ -3,7 +3,7 @@ title: "Postcards and the gravity of sound (2017–2019)"
 date: 2026-12-19
 period: "2017–2019"
 order: 300
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T1 phenomenology module]
 corpus_sources: ["Vear 2019, Gravities, trajectories and Postcards (Macmillan)"]
 ---

@@ -3,7 +3,7 @@ title: "Jess+: a robot arm, an inclusive trio and a hierarchy of trust (2022–2
 date: 2026-12-19
 period: "2022–2024"
 order: 1000
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T3 artificial sentience]
 corpus_sources: ["Vear, Hazzard, Moroz & Benerradi 2024, Jess+: AI and Robotics with Inclusive Music-Making (CHI 2024)", "Hazzard, Vear & Moroz 2024, Towards a Hierarchy of Trust in Human-AI Music-Making (GenAICHI, CHI 2024)", "Vear et al. 2024 (EvoMUSART)"]
 ---

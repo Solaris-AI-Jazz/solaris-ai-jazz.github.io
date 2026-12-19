@@ -3,7 +3,7 @@ title: "Giese, the first listeners and the founding of the L Matrix (Nov–Dec 2
 date: 2026-12-19
 period: "Nov–Dec 2026"
 order: 1850
-published: false   # set to true once Craig approves
+published: true
 threads: [T1 phenomenology module, T2 graphic score, T3 artificial sentience]
 corpus_sources: [S-20261214-A0-1, "timeline/CHRONOLOGY.md", "00_START_HERE.md", P-16, P-19, P-20, D-14]
 ---

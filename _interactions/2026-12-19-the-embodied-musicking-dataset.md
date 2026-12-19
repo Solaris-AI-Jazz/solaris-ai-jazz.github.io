@@ -3,7 +3,7 @@ title: "The Embodied Musicking Dataset: questionable data, transformative music 
 date: 2026-12-19
 period: "2020"
 order: 600
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice, T4 dataset v2]
 corpus_sources: ["Vear et al. 2024, Building an Embodied Musicking Dataset for co-creative music-making (EvoMUSART)", P-23, Q-05]
 ---

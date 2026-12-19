@@ -3,7 +3,7 @@ title: "A Sentimental Journey: composing streams of sensation (2010–2016)"
 date: 2026-12-19
 period: "2010–2016"
 order: 200
-published: false   # set to true once Craig approves
+published: true
 threads: [T0 lineage and practice]
 corpus_sources: ["Vear 2016, International Journal of Performance Arts and Digital Media"]
 ---
