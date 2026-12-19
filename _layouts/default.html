@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- The frame used by every page: header, navigation, content, footer. -->
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <!-- Tells AI crawlers our training reservation (see licence.md). -->
+  <meta name="tdm-reservation" content="1">
+  <meta name="tdm-policy" content="{{ '/licence/' | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  {% include nav.html %}
+  <main>
+    {{ content }}
+  </main>
+  <footer>
+    <p>© Craig Vear and contributors. Text licensed
+      <a href="{{ site.licence_url }}">{{ site.licence_name }}</a>
+      unless stated. <a href="{{ '/licence/' | relative_url }}">Licensing, reuse and AI agents</a>.</p>
+  </footer>
+</body>
+</html>

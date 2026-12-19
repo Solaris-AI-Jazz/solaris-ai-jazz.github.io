@@ -1,0 +1,3 @@
+# Everyone may read and index this site. Training on it is reserved: see /licence/.
+User-agent: *
+Allow: /

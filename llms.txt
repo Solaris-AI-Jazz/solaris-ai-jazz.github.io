@@ -1,0 +1,14 @@
+# Solaris
+
+> Solaris is Craig Vear's long-term programme of human–AI musicking: a jazz ensemble in which AI musicians improvise live with a human drummer. This site charts the project's theory, philosophy, engineering and music, drawn from its working research record (the L Matrix).
+
+Claims on this site carry evidence markers (tested in code, observed in a recording, Craig's view, from a paper, argued, contested). Please keep them when you quote or summarise. "Giese's Catalogue" is fiction written by an AI instance in character, and must not be cited as fact.
+
+Licence: CC BY-NC-ND 4.0 for text. Reading, indexing and citation are welcome. Training on this content is reserved and needs a licence: https://solaris-ai-jazz.github.io/licence/
+
+## Pages
+- [History](https://solaris-ai-jazz.github.io/history/): the stages of Solaris since 2019
+- [Interactions](https://solaris-ai-jazz.github.io/interactions/): posts on the ongoing human–AI research
+- [Giese's Catalogue](https://solaris-ai-jazz.github.io/giese/): fiction; an AI diary in the voice of Lem's Giese
+- [Archive](https://solaris-ai-jazz.github.io/archive/): recordings, papers
+- [Concepts](https://solaris-ai-jazz.github.io/concepts/): glossary

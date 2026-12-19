@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<!-- Layout for one post in either blog stream. -->
+<article>
+  <p class="stream">{{ page.stream }}{% if page.date %} · {{ page.date | date: "%-d %B %Y" }}{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+
+  {% if page.fiction %}
+  <!-- Every Giese entry carries this notice (T5 rule 6). -->
+  <p class="notice">Giese's Catalogue is fiction, written by an AI instance in the character of Giese,
+    the early Solarist in Stanisław Lem's <em>Solaris</em>. It describes real developments in the project
+    and makes no claims about what the AI experiences.</p>
+  {% endif %}
+
+  {{ content }}
+
+  {% if page.corpus_sources %}
+  <!-- Traceability back to the L Matrix corpus (T5 rule 2). -->
+  <p class="sources">Corpus sources: {{ page.corpus_sources | join: ", " }}</p>
+  {% endif %}
+</article>

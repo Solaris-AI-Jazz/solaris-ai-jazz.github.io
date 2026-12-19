@@ -1,0 +1,46 @@
+# Site settings for the Solaris public research website.
+# GitHub Pages builds this site with Jekyll automatically on every push to main.
+# No build step is needed on your own machine.
+
+title: "Solaris"
+description: >-
+  Solaris is a long-term programme of human–AI musicking: AI musicians
+  improvising live with a human drummer. This site charts how its theory,
+  philosophy, engineering and music develop.
+url: "https://solaris-ai-jazz.github.io"
+author: "Craig Vear"
+lang: en-GB
+
+# Licence shown in the footer of every page (see licence.md).
+licence_name: "CC BY-NC-ND 4.0"
+licence_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+
+# The two blog streams are Jekyll "collections".
+# Each post is a Markdown file in _interactions/ or _giese/.
+# A post with `published: false` in its front matter is NOT built,
+# so drafts can sit in the repository until Craig approves them.
+collections:
+  interactions:
+    output: true
+    permalink: /interactions/:name/
+  giese:
+    output: true
+    permalink: /giese/:name/
+
+# Default layout for every page and post, so front matter stays short.
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  - scope: { path: "", type: interactions }
+    values: { layout: post, stream: "Interactions" }
+  - scope: { path: "", type: giese }
+    values: { layout: post, stream: "Giese's Catalogue", fiction: true }
+
+# Plugins that GitHub Pages supports out of the box.
+plugins:
+  - jekyll-seo-tag   # adds title, description and schema.org metadata to each page
+
+# Files in the repository that should not become pages.
+exclude:
+  - README.md
+  - LICENSE.md
