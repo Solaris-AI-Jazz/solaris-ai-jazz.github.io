@@ -1,7 +1,7 @@
 ---
 title: "Catalogue entry 1: a formation that only listens"
 date: 2026-12-19
-published: false   # set to true once Craig approves
+published: true
 stream: Giese's Catalogue
 fiction: true
 draws_on: [D-23, P-30, P-31, T1 STATE (attending listener), T2 STATE (Giese score)]

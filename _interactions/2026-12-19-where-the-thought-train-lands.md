@@ -1,7 +1,7 @@
 ---
 title: "Where the thought-train lands"
 date: 2026-12-19
-published: false   # set to true once Craig approves
+published: true
 stream: Interactions
 threads: [T1 phenomenology module, T3 artificial sentience]
 corpus_sources: [S-20261214-A0-1, S-20261218-T3-1, D-14, D-23, P-07, P-29, Q-23, K-08]

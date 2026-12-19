@@ -12,4 +12,4 @@ permalink: /licence/
 
 **AI agents and crawlers** are welcome to read, index and cite this site; see [llms.txt](/llms.txt). Text and data mining for training AI models is reserved: under the EU Copyright Directive (Article 4(3)) and equivalent provisions, the rightsholder reserves these rights, as stated in this page's `tdm-reservation` metadata. Training use needs a licence.
 
-**Enquiries.** [DRAFT NOTE: contact address to add]
+**Enquiries.** Craig Vear: [craigvear123@gmail.com](mailto:craigvear123@gmail.com)

@@ -1,7 +1,7 @@
 ---
 permalink: /history/
 title: "A history of Solaris"
-published: false   # set to true once Craig approves
+published: true
 sources: interview Q7; T0 STATE; timeline/CHRONOLOGY.md; S-20261219-T5-1; solarisjazz.bandcamp.com
 ---
 
@@ -11,7 +11,7 @@ Solaris is Craig Vear's long-term programme of human–AI musicking: a jazz ense
 
 The number of stages is open. Nominally there are ten: "if it happens to be 20 albums … similarly … only 4, that is fine." *(Craig, interview)*
 
-> **How to read this page.** Each claim carries a marker: *Craig's view*, *from a paper* (with its authors named), *observed in a recording* or *tested in code*. Where a date is approximate, it says so. [DRAFT NOTE: dates marked "?" wait for Craig.]
+> **How to read this page.** Each claim carries a marker: *Craig's view*, *from a paper* (with its authors named), *observed in a recording* or *tested in code*. Details still being confirmed are marked as such.
 
 ## Before Solaris
 
@@ -19,23 +19,23 @@ The number of stages is open. Nominally there are ten: "if it happens to be 20 a
 - **2004.** He is composer-in-residence in Antarctica and makes *Singing Ringing Buoy*. Real-time and generative work follows from there. *(Craig's view)*
 - **2016.** Craig and Fabrizio Poltronieri begin working together on creative AI. *(from a paper: Poltronieri & Vear, 2025)*
 - **2018 onwards.** The Embodied Musicking Robots project, whose approach (AI that takes part in music-making through the body, not through notation) is the root of Solaris. *(from a paper: Vear, 2021, Frontiers in Robotics and AI)*
-- **?** Proto-experiments. [DRAFT NOTE: Craig is adding these to the library.]
+- **?** Proto-experiments. *(details to be confirmed)*
 
 ## 'Patabots (2019)
 
-The project's first recordings were made under the name 'Patabots: *The Voight-Kampff Test* and *Seven Pleasures of Pris* (both 2019, on Bandcamp). *(Craig's view; observed in recordings)* Both titles point to Philip K. Dick's androids. The test that tells a machine from a human, and an android who wants to live, open a project that would ask whether a machine can take part in music as a partner. [DRAFT NOTE: this reading of the titles is mine; confirm or cut.]
+The project's first recordings were made under the name 'Patabots: *The Voight-Kampff Test* and *Seven Pleasures of Pris* (both 2019, on Bandcamp). *(Craig's view; observed in recordings)* Both titles point to Philip K. Dick's androids. The test that tells a machine from a human, and an android who wants to live, open a project that would ask whether a machine can take part in music as a partner. *(details to be confirmed)*
 
 ## Stage 1: *Tree Mountains*
 
-A trio of AI piano, AI bass and AI drums/TR-909, with Craig as "a single human-in-the-loop on drums". *(Bandcamp)* The AI musicians were trained on the Embodied Musicking Dataset, recorded with professional musicians during the first 2020 COVID lockdown. It captured how players move and respond, not only the notes they play. *(from a paper: Vear, Poltronieri et al., EvoMUSART)* [DRAFT NOTE: confirm which dataset trained stage 1. *Crafting Artificial Musicians* mentions jazz pianists recorded over two years.] The ensemble has been performing "since 2019 in various guises". *(from a paper: Vear & Poltronieri, Crafting Artificial Musicians)*
+A trio of AI piano, AI bass and AI drums/TR-909, with Craig as "a single human-in-the-loop on drums". *(Bandcamp)* The AI musicians were trained on the Embodied Musicking Dataset, recorded with professional musicians during the first 2020 COVID lockdown. It captured how players move and respond, not only the notes they play. *(from a paper: Vear, Poltronieri et al., EvoMUSART)* *(details to be confirmed)* The ensemble has been performing "since 2019 in various guises". *(from a paper: Vear & Poltronieri, Crafting Artificial Musicians)*
 
-Recordings on Bandcamp include the studio album *Tree Mountains*, demos (2024), and live sets at AIMC in Oxford (September 2024), Stallet in Stockholm (December 2024), Monash Music and SensiLab in Victoria, Australia, Oxford University, and The Bell in Beeston, Nottingham. Codebase: `AI_jazz_trio`. [DRAFT NOTE: studio album date?]
+Recordings on Bandcamp include the studio album *Tree Mountains*, demos (2024), and live sets at AIMC in Oxford (September 2024), Stallet in Stockholm (December 2024), Monash Music and SensiLab in Victoria, Australia, Oxford University, and The Bell in Beeston, Nottingham. Codebase: `AI_jazz_trio`. *(details to be confirmed)*
 
 ## Stage 2: *Extensors*
 
 A departure into machine jazz. It was not punk rock, but it applied the essence of punk: breaking rules. The AI quartet played guitar, bass and piano, and the drums and 909 were engineered as an extension of the human drummer. *(Craig's view)* Codebase: `solaris2`, with the graphics applications `backstage_sdl2` and `dune-main`. The *Ambleside_demos* on Bandcamp come from its development phase. The album *Extensors* has been recorded and is waiting to be mixed. *(Craig's view)*
 
-A 2025 paper describes this stage as a creative-AI ensemble with a digital score, perceived by human musicians as "a competent improviser". Its first author, Fabrizio Poltronieri, argues that it is close to a sentient system. That claim is the co-author's. Craig is less convinced, and the project treats it as a question to test, not a result. *(from a paper: Poltronieri & Vear, 2025; Craig's view)* [DRAFT NOTE: recording dates?]
+A 2025 paper describes this stage as a creative-AI ensemble with a digital score, perceived by human musicians as "a competent improviser". Its first author, Fabrizio Poltronieri, argues that it is close to a sentient system. That claim is the co-author's. Craig is less convinced, and the project treats it as a question to test, not a result. *(from a paper: Poltronieri & Vear, 2025; Craig's view)* *(details to be confirmed)*
 
 ## Stage 3: in development (from November 2026)
 
@@ -47,4 +47,4 @@ Craig's statement of stage 3: it "brings an AI closer to being a listener than h
 
 ## Credits
 
-Craig Vear: concept, engineering, drums. Fabrizio Poltronieri: co-author of the Solaris papers. Jonathan Eato: producer. The musicians of the Embodied Musicking Dataset. AI collaborators including Claude, ChatGPT and the interview host. [DRAFT NOTE: full credits per album?]
+Craig Vear: concept, engineering, drums. Fabrizio Poltronieri: co-author of the Solaris papers. Jonathan Eato: producer. The musicians of the Embodied Musicking Dataset. AI collaborators including Claude, ChatGPT and the interview host. *(details to be confirmed)*
