@@ -1,6 +1,8 @@
 ---
 title: "Genesis: the autonomous laptop musicians (2014)"
 date: 2026-12-19
+period: "2014"
+order: 100
 published: true
 threads: [T0 lineage and practice, T3 artificial sentience]
 corpus_sources: ["Vear 2014, Digital Creativity 25(4)", "master §3", D-14, P-07]

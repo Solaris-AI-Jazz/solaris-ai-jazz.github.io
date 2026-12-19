@@ -1,6 +1,8 @@
 ---
 title: "The interview that started the L Matrix"
 date: 2026-12-19
+period: "Nov 2026"
+order: 1800
 published: true
 threads: [T0 lineage and practice, T1 phenomenology module, T3 artificial sentience]
 corpus_sources: [reorg-2026, S-20261214-A0-1, master §1 and §4, P-16, Q-18]

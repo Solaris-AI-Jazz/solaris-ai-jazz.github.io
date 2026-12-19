@@ -1,6 +1,8 @@
 ---
 title: "Where the thought-train lands"
 date: 2026-12-19
+period: "Nov–Dec 2026"
+order: 1900
 published: true
 stream: Interactions
 threads: [T1 phenomenology module, T3 artificial sentience]
