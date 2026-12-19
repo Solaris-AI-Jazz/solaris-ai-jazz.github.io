@@ -14,7 +14,7 @@ Looking back, it was a formational step. Within a month it had changed Solaris's
 
 Before answering the first question, Craig made the host an offer. An AI cannot hear a recording the way a drummer does. So could it experience a performance through the data Solaris itself produces: the drummer's sound as Solaris hears it, the outputs of each neural network, the thought-train manager's choices, the harmony and the notes? That data, he wrote, "could be a music score of sorts describing the entire ecosystem of live-sound - percept - umwelt - input - prediction - thought-train - gesture - affect - awareness - harmony - note choice - live-sound." *(Craig, interview)*
 
-He sent performance logs. The host read them and described a journey through the streams. That reading started the code work on the listener that runs through the December posts on this site. *(observed in the logs; Solaris now logs every song as JSON at ten frames a second, tested in code)*
+He sent performance logs. The host read them and described a journey through the streams. That reading started the code work on the listener that runs through the December posts on this site. *(observed in the logs; Solaris 3 can now log each song as JSON at ten frames a second, tested in code)*
 
 ## The design principle
 
@@ -30,4 +30,4 @@ These two points became the corpus's rules. Craig's openness to the AI is record
 
 ## Why a matrix
 
-The interview also exposed a plain fact: the AI host would not remember any of it. Each new conversation starts from zero. Two weeks after the interview ended, on 14 December 2026, Craig founded the L Matrix, a longitudinal record modelled on The Mariner's design, so that the thinking between him and his AI collaborators could build up instead of being lost. The charter quotes the interview's own test of a collaboration: "the difference between the first exchange and the last, on both sides." *(corpus charter, §1)*
+The interview also exposed a plain fact: the AI host would not remember any of it. Each new conversation starts from zero. Twelve days after the interview ended, on 14 December 2026, Craig founded the L Matrix, a longitudinal record modelled on The Mariner's design, so that the thinking between him and his AI collaborators could build up instead of being lost. The charter quotes the interview's own test of a collaboration: "the difference between the first exchange and the last, on both sides." *(corpus charter, §1)*
