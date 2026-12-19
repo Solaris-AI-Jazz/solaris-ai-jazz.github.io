@@ -17,8 +17,9 @@ The number of stages is open. Nominally there are ten: "if it happens to be 20 a
 
 - **1978 onwards.** Craig starts on drums and a ZX Spectrum at the age of eight. *(Craig's view)*
 - **2004.** He is composer-in-residence in Antarctica and makes *Singing Ringing Buoy*. Real-time and generative work follows from there. *(Craig's view)*
+- **2014.** "Music, dimensions and play: composing for autonomous laptop musicians and improvising humans" (*Digital Creativity*) sets out an early form of the question: how humans improvise with autonomous machine musicians. *(from a paper: Vear, 2014)*
 - **2016.** Craig and Fabrizio Poltronieri begin working together on creative AI, founding a Creative-AI research lab at a previous institution. *(from a paper: Poltronieri & Vear, 2025)*
-- **2018 onwards.** The Embodied Musicking Robots project. Its approach, AI that takes part in music-making from inside the flow rather than through notation or audio generation, is the root of Solaris. *(from a paper: Vear, 2021, Frontiers in Robotics and AI; Vear, "Embodied Musicking Robots", in* The Language of Creative AI*, Springer, 2022)*
+- **2018 onwards.** The Embodied Musicking Robots project. Its approach, AI that takes part in music-making from inside the flow rather than through notation or audio generation, is the root of Solaris. Early statements: "Creative AI and Embodied Robots in Music: a hybrid of practice and meaning" (2019) and, with Poltronieri, "Human-Centred and Creative AI in Performative Robots" (2020). *(from papers: Vear 2019; Vear & Poltronieri 2020; Vear 2021, Frontiers in Robotics and AI; Vear 2022, in* The Language of Creative AI*)*
 
 ## 'Patabots (2019 to 2020)
 

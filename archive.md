@@ -22,13 +22,18 @@ All released recordings are on [Bandcamp](https://solarisjazz.bandcamp.com/).
 | Year | Paper | Authors | Access |
 | --- | --- | --- | --- |
 | 2025 | AI sentience is just around the corner: Solaris 2, a creative-AI score and punk rock band with human in the loop | F. Poltronieri, C. Vear | Open access (CC BY 3.0) |
-| 2025 | PACMMAN (TENOR 2025) | C. Vear et al. | Open access |
+| 2025 | Analysing the digiscore corpus: the PACMMAN framework (TENOR 2025) | C. Vear | Open access |
 | 2025 | Meaningful Interactions in Human-AI Musicking (Audio Mostly) | O. Miles, A. Hazzard, S. Moroz, L. Bishop, C. Vear | |
 | 2024 | Towards sentience: a path through jazz, datasets and digital scores (ISEA, Brisbane) | F. Poltronieri, C. Vear | |
 | 2024 | Towards a Hierarchy of Trust in Human-AI Music-Making (GenAICHI, CHI) | A. Hazzard, C. Vear, S. Moroz | |
 | 2024 | Jess+: AI and robotics with inclusive music-making (CHI) | C. Vear, A. Hazzard, S. Moroz, J. Benerradi | Open version |
+| 2023 | *The Language of Creative AI: Practices, Aesthetics and Structures* (Springer, edited book) | F. Poltronieri, C. Vear (eds) | [Book](https://link.springer.com/book/10.1007/978-3-031-10960-7) |
+| 2023 | Five provocations for a more creative TAS (Trustworthy Autonomous Systems symposium) | S. Benford, A. Hazzard, C. Vear, H. Webb et al. | |
 | 2023 | Human-AI Musicking: a framework for designing AI for music co-creativity (AIMC) | C. Vear, S. Benford, J. Martinez Avila, S. Moroz | [Open](https://aimc2023.pubpub.org/pub/zd46ltn3) |
 | 2021 | Creative AI and Musicking Robots (Frontiers in Robotics and AI) | C. Vear | [Open access](https://doi.org/10.3389/frobt.2021.631752) |
+| 2020 | Human-Centred and Creative AI in Performative Robots | C. Vear, F. Poltronieri | |
+| 2019 | Creative AI and Embodied Robots in Music: a hybrid of practice and meaning | C. Vear | |
+| 2014 | Music, dimensions and play: composing for autonomous laptop musicians and improvising humans (*Digital Creativity* 25(4), 343–356) | C. Vear | |
 | 2025 | Crafting Artificial Musicians: building Solaris as a co-operative, perceiving and creative AI, in *Artificial Media* (Springer) | C. Vear, F. Poltronieri | [Book](https://link.springer.com/book/9783031890369) |
 | 2024 | Musicking with Solaris: a systematic musicology method (MAI Music Studies, Stockholm) | C. Vear, F. Poltronieri | |
 | 2024 | Building an Embodied Musicking Dataset for co-creative music-making (EvoMUSART) | C. Vear, F. Poltronieri et al. | |
