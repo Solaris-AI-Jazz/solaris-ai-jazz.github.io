@@ -47,11 +47,11 @@ During 2020 the Max patches were rebuilt in Python as the **EMR** engine (Octobe
 
 A trio of AI piano, AI bass and AI drums/TR-909, with Craig as "a single human-in-the-loop on drums". *(Bandcamp)* Its AI musicians run on the Embodied AI engine described above. *(from a paper: Vear & Poltronieri, "Crafting Artificial Musicians", in* Artificial Media*, Springer, 2025)* The ensemble has been performing "since 2019 in various guises". *(from a paper: Vear & Poltronieri, Crafting Artificial Musicians)*
 
-Performances include the Haslet Rooms, London (March 2024); New College, Oxford (June 2024); AIMC, Oxford (September 2024); SensiLab, Monash University (September 2024); Music, Monash University (October 2024); and Stallet, Stockholm (December 2024), alongside the paper "Musicking with Solaris" at the first MAI Music Studies conference there. The live album *Tree Mountains – LIVE* was released in May 2025. *(The Digital Score outputs list; Bandcamp)* Codebase: `AI_jazz_trio`. *(details to be confirmed)*
+Performances include the Haslet Rooms, London (March 2024); New College, Oxford (June 2024); AIMC, Oxford (September 2024); SensiLab, Monash University (September 2024); Music, Monash University (October 2024); and Stallet, Stockholm (December 2024), alongside the paper "Musicking with Solaris" at the first MAI Music Studies conference there. The live album *Tree Mountains – LIVE* was released in May 2025. *(The Digital Score outputs list; Bandcamp)* Its visual score, ***Backstage***, was created by **Fabrizio Poltronieri**. *(Craig's view)* Codebase: `AI_jazz_trio`. *(details to be confirmed)*
 
 ## Stage 2: *Extensors*
 
-A departure into machine jazz. It was not punk rock, but it applied the essence of punk: breaking rules. The AI quartet played guitar, bass and piano, and the drums and 909 were engineered as an extension of the human drummer. *(Craig's view)* Codebase: `solaris2`, with the graphics applications `backstage_sdl2` and `dune-main`. The *Ambleside_demos* on Bandcamp come from its development phase. The album *Extensors* has been recorded and is waiting to be mixed. *(Craig's view)*
+A departure into machine jazz. It was not punk rock, but it applied the essence of punk: breaking rules. The AI quartet played guitar, bass and piano, and the drums and 909 were engineered as an extension of the human drummer. *(Craig's view)* Its visual score, ***Dune***, was created by **Fabrizio Poltronieri**. *(Craig's view)* Codebase: `solaris2`, with the graphics applications `backstage_sdl2` and `dune-main`. The *Ambleside_demos* on Bandcamp come from its development phase. The album *Extensors* has been recorded and is waiting to be mixed. *(Craig's view)*
 
 A 2025 paper describes this stage as a creative-AI ensemble with a digital score, perceived by human musicians as "a competent improviser". Its first author, Fabrizio Poltronieri, argues that it is close to a sentient system. That claim is the co-author's. Craig is less convinced, and the project treats it as a question to test, not a result. *(from a paper: Poltronieri & Vear, 2025; Craig's view)* *(details to be confirmed)*
 
@@ -65,4 +65,4 @@ Craig's statement of stage 3: it "brings an AI closer to being a listener than h
 
 ## Credits
 
-Craig Vear: concept, engineering, drums. Fabrizio Poltronieri: co-author of the Solaris papers. Jonathan Eato: producer. The musicians of the Embodied Musicking Dataset. AI collaborators including Claude, ChatGPT and the interview host. *(details to be confirmed)*
+Craig Vear: concept, engineering, drums. Fabrizio Poltronieri: creator of the visual scores *Backstage* (*Tree Mountains*) and *Dune* (*Extensors*), and co-author of the Solaris papers. Jonathan Eato: producer. The musicians of the Embodied Musicking Dataset. AI collaborators including Claude, ChatGPT and the interview host. *(details to be confirmed)*
