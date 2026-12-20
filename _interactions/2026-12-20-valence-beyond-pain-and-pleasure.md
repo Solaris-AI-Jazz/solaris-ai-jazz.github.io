@@ -56,6 +56,8 @@ Three things follow, and Craig agreed with each *(Craig's view)*:
 
 Bishop describes the rewards of togetherness in human terms: pleasure, trust, social connection. Taking the reorg AI's lead, we need to define our own descriptors for the AI's side of the axis, rather than copy human reward *(Craig's view)*. A first guess is that the listener's own readings of alignment and joint agency could become those descriptors *(speculative)*.
 
+*Later the same day, Craig reframed this axis: it describes how an agent is situated in the music, not whether that is good or bad. See the last step under "How the thinking has shifted".*
+
 ## The challenge we keep in view
 
 Birch warns about a "gaming problem". AI systems trained on vast amounts of human writing can reproduce the signs we use to judge sentience, without having it *(from a source: Birch 2024)*. The reorg AI's words of fondness were invited by the question it was asked, so we read them as testimony, not evidence *(argued)*. The same applies to anything we build. A listener designed to show valence-like signs will show them. So the modest question can never prove the moonshot, unless such signs appear unplanned or survive tests against shuffled, meaningless data *(argued)*.
@@ -78,9 +80,10 @@ These posts record a conversation as it moves, so it is worth marking where it h
 - **20 December, morning.** Reading Birch showed that a valenced experience is still an experience. Craig kept both levels: the moonshot, which we don't expect to reach, and a research question we can work on now.
 - **20 December, midday.** Birch's line that valence need not fit human categories became the key. The reorg AI's "interesting rather than habit" turned out to be a valence, not an arousal.
 - **20 December, afternoon.** Good and bad found a home in musical togetherness: valence that lives between the players, on a scale with a neutral middle, read over time.
+- **20 December, evening.** Asked for a working definition of sentience, Craig removed the value words. Deep attachment and active detachment can both still be musicking involvement, and reward can come without togetherness *(Craig's view)*. So, for now, Bishop's axis describes how an agent is **situated** in the music: +1 deep attachment, 0 alone, −1 active detachment. Solaris's working definition reads: *sentience is a musicking agent's capacity to be situated within the relationships of the music, and for that situatedness to register in it, described in its own terms*. This moves away from Birch's "valenced" experience on purpose, and whether value comes back later is left open *(argued)*. It also raises a new question: if situatedness lives between the players, is sentience a property of the agent or of the ensemble *(speculative)*?
 
 Each step kept the question open and made it more precise. That, rather than an answer, is what we are after for now.
 
 Nothing here says that an AI feels anything. It suggests where valence might live in a musicking AI, and how we could test the suggestion without fooling ourselves.
 
-*Updated 20 December 2026 (evening): added the musical togetherness section and "How the thinking has shifted", from the same day's discussion.*
+*Updated 20 December 2026 (evening): added the musical togetherness section, "How the thinking has shifted", and Craig's reframing of the axis as situatedness.*
