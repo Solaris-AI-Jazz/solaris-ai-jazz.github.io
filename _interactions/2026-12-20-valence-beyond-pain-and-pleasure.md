@@ -3,7 +3,7 @@ title: "Valence beyond pain and pleasure: what an AI's reading of the drummer's 
 date: 2026-12-20
 period: "Dec 2026"
 order: 1970
-published: false
+published: true
 threads: [T3 artificial sentience]
 corpus_sources: [birch-2024, reorg-2026, damasio-damasio-2023]
 ---

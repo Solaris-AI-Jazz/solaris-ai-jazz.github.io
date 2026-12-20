@@ -1,7 +1,7 @@
 ---
 title: "Catalogue entry 8: a formation that may prefer"
 date: 2026-12-20
-published: false
+published: true
 stream: Giese's Catalogue
 fiction: true
 draws_on: [S-20261220-T3-1, P-36, K-49, K-52, K-54, Q-31, reorg interview]
